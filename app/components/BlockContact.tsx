@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import EmailIcon from "../assets/icons/email-icon.svg";
 import LinkedInIcon from "../assets/icons/linkedin-icon.svg";
+import GitHubIcon from "../assets/icons/github-icon.svg";
 
 const baseServices = [
   "Frontend Dev",
@@ -43,9 +44,21 @@ const contactLinks = [
   // },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/fernando-castellanos-03a484160/",
+    href: "https://www.linkedin.com/in/fernando-castellanos-dev/",
     icon: LinkedInIcon,
     alt: "LinkedIn icon",
+  },
+  {
+    label: "PrivatePepega",
+    href: "https://github.com/PrivatePepega",
+    icon: GitHubIcon,
+    alt: "GitHub icon",
+  },
+  {
+    label: "FernandoJCastellanos",
+    href: "https://github.com/FernandoJCastellanos",
+    icon: GitHubIcon,
+    alt: "GitHub icon",
   },
   // {
   //   label: "Curriculum Vitae",
