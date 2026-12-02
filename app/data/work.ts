@@ -23,6 +23,7 @@ import backend from "../assets/dev work/backend project.png";
 import taskHub from "../assets/dev work/task hub picture.png";
 import cryptoIntel from "../assets/dev work/cryptointel.png";
 import whatarethose from "../assets/dev work/whatarethose.png";
+import javaTaskApp from "../assets/dev work/java task app.png";
 
 
 export type WorkItem = {
@@ -67,6 +68,22 @@ export const featuredWork: WorkItem[] = [
 ];
 
 export const portfolioWork: WorkItem[] = [
+  {
+    thumbnail: backend,
+    name: "Simple Ticketing System backend",
+    description: "A Ticketing app built with Java spring boot",
+    github: "https://github.com/PrivatePepega/java-springBoot-ticketSystem",
+
+    techstack: ["Java", "Spring Boot"],
+  },
+  {
+    thumbnail: javaTaskApp,
+    name: "Simple Task App",
+    description: "A simple common task app built with Java spring boot",
+    github: "https://github.com/PrivatePepega/java-task-app",
+
+    techstack: ["Java", "Spring Boot", "Vite"],
+  },
   {
     thumbnail: cryptoIntel,
     name: "Ai Finance Research Platform",
